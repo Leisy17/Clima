@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplicación del Clima</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌤 Clima en Tiempo Real</h1>
+      <p class="subtitle">Consulta el clima de cualquier ciudad del mundo</p>
+    </header>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Ingresa el nombre de una ciudad..."
+        autocomplete="off"
+      />
+      <button id="searchBtn">Obtener Clima</button>
+    </div>
+
+    <div id="errorMsg" class="error-msg hidden"></div>
+
+    <div id="resultsContainer" class="results-container"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
